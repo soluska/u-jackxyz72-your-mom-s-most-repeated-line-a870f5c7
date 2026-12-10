@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write one mother's most repeated line to /output/entry.txt."""
+"""Write one mother's dawn wake-up line to /output/entry.txt."""
 
 import os
 
